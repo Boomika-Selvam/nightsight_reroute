@@ -17,13 +17,13 @@ usage = Counter(e for v in sim.vehicles for e in zip(v.route, v.route[1:]))
 hazard_edge = usage.most_common(1)[0][0]
 print("Hazard edge:", hazard_edge)
 
-for t in range(150):
-    if t == 30:
+for t in range(300):
+    if t == 120:
         sim.inject_hazard(hazard_edge, 0.1)
     sim.step()
     bus.drain()
 
-before = [s for t, s in speeds[hazard_edge] if t <= 30]
-after = [s for t, s in speeds[hazard_edge] if t > 30]
+before = [s for t, s in speeds[hazard_edge] if t <= 120]
+after = [s for t, s in speeds[hazard_edge] if t > 120]
 print(f"Mean speed before: {sum(before)/max(len(before),1):.1f} m/s")
 print(f"Mean speed after : {sum(after)/max(len(after),1):.1f} m/s")
