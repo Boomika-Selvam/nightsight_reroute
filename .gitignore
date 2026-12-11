@@ -3,3 +3,33 @@ data/
 results/
 __pycache__/
 *.pt
+third_party/
+
+# data, outputs, media
+runs/
+results/
+data/
+*.mp4
+*.avi
+*.mov
+test_clips/
+test_images/
+test_images_bumps/
+
+# scratch files in the project root
+/*.png
+/*.jpeg
+/*.jpg
+/bundle.txt
+/tree.txt
+
+# environment and weights
+.venv/
+venv/
+__pycache__/
+.env
+.streamlit/secrets.toml
+*.pt
+*.pth
+!models/*.pt
+!models/*.pth
